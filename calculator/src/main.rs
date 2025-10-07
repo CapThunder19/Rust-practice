@@ -21,7 +21,7 @@ fn main() {
     let result  = match operator{
         "+" => num1 + num2,
         "-" => num1 - num2,
-        "*" => num1 * num2,
+        "*" => num1 * num2,   
         "/" => {
             if num2 == 0.0 {
                 println!("Error: Division by zero is not allowed.");
