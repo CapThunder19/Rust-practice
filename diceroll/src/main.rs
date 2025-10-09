@@ -9,6 +9,7 @@ fn main(){
 
     let rolls: u32 = input.trim().parse().expect("please type a number");
     let mut total: u32 = 0;
+    
 
     for _ in 0..rolls{
         let total = rand::thread_rng().gen_range(1..=6);
